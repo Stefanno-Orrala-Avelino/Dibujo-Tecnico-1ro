@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="paper">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Geometría descriptiva aplicada al dibujo técnico: sistema diédrico, axonométrico, planos acotados y perspectiva." />
+  <title>Pilar 02: Geometría Descriptiva // TRAZO.CAD</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-nav="inicio">
+  <a class="skip-link" href="#main-content">Saltar al contenido principal</a>
+  <header class="navbar" id="navbar">
+    <div class="navbar__inner container">
+      <a href="index.html" class="brand" aria-label="Inicio - TRAZO Dibujo Técnico">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
+            <rect x="2" y="2" width="28" height="28" stroke="currentColor" stroke-width="1.5" />
+            <path d="M2 22 L22 2 M10 30 L30 10" stroke="currentColor" stroke-width="1.2" stroke-dasharray="2 2" />
+            <circle cx="16" cy="16" r="5" stroke="var(--accent)" stroke-width="1.8" />
+            <path d="M16 7 V25 M7 16 H25" stroke="var(--accent)" stroke-width="1.2" />
+          </svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">TRAZO<span class="brand__accent">.CAD</span></span>
+          <span class="brand__sub mono">NORM ISO 128 // REV 05</span>
+        </span>
+      </a>
+      <nav class="nav" id="primary-nav" aria-label="Navegación principal">
+        <ul class="nav__list">
+          <li><a class="nav__link is-active" href="index.html" data-section="inicio"><span class="mono">01</span> Inicio</a></li>
+          <li><a class="nav__link" href="galeria.html" data-section="galeria"><span class="mono">02</span> Galería</a></li>
+          <li><a class="nav__link" href="historia.html" data-section="historia"><span class="mono">03</span> Historia</a></li>
+          <li><a class="nav__link" href="aplicaciones.html" data-section="aplicaciones"><span class="mono">04</span> Aplicaciones</a></li>
+        </ul>
+      </nav>
+      <div class="navbar__tools">
+        <div class="coord-readout mono" aria-hidden="true">
+          <span class="coord-readout__dot"></span>
+          <span id="coord-x">X: 000.0</span>
+          <span id="coord-y">Y: 000.0</span>
+          <span class="coord-readout__unit">mm</span>
+        </div>
+        <button type="button" class="theme-toggle mono" id="theme-toggle" aria-pressed="false">
+          <span class="theme-toggle__swatch" aria-hidden="true"></span>
+          <span class="theme-toggle__label" id="theme-label">CIANOTIPO</span>
+        </button>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Abrir menú">
+          <span class="nav-toggle__line"></span><span class="nav-toggle__line"></span><span class="nav-toggle__line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main id="main-content">
+    <section class="page-header">
+      <div class="container">
+        <nav class="breadcrumb mono" aria-label="Ruta de navegación">
+          <a href="index.html">Inicio</a>
+          <span class="breadcrumb__sep">/</span>
+          <a href="index.html">Inicio</a>
+          <span class="breadcrumb__sep">/</span>
+          <span aria-current="page">Geometría Descriptiva</span>
+        </nav>
+        <div class="section__eyebrow mono">PILAR 02 // BASE MATEMÁTICA PROYECTIVA</div>
+        <h1 class="section__title">Geometría Descriptiva</h1>
+        <p class="section__lead">Ciencia geométrica que proyecta cuerpos tridimensionales sobre planos bidimensionales conservando relaciones espaciales medibles con exactitud.</p>
+        <div class="segment-nav" aria-label="Navegación de segmentos">
+          <a href="index.html" class="segment-pill">← Volver a Inicio</a>
+          <a href="pilar-normalizacion.html" class="segment-pill">01. Normalización (ISO/DIN)</a>
+          <a href="pilar-geometria.html" class="segment-pill is-active">02. Geometría Descriptiva</a>
+          <a href="pilar-cad.html" class="segment-pill">03. Tablero al CAD</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="segment-grid reveal">
+          <div class="media-box" data-media-box>
+            <div class="media-box__toolbar">
+              <span class="media-box__label mono">PROYECCIÓN DIÉDRICA // PV + PH</span>
+              <div class="media-switch">
+                <button type="button" class="media-switch__btn mono is-active" data-mode="png" aria-pressed="true">LÁMINA PNG</button>
+                <button type="button" class="media-switch__btn mono" data-mode="svg" aria-pressed="false">ESQUEMA SVG</button>
+              </div>
+            </div>
+            <div class="media-box__stage">
+              <div data-media-view="png"><img src="assets/img/pilar-geometria.png" alt="Planos vertical y horizontal en geometría descriptiva" class="media-box__img" /></div>
+              <div data-media-view="svg" hidden>
+                <svg viewBox="0 0 360 255" fill="none">
+                  <line x1="30" y1="128" x2="330" y2="128" stroke="currentColor" stroke-width="2" />
+                  <text x="334" y="132" class="svg-dim mono">LT</text>
+                  <polygon points="100,45 190,45 160,104 100,104" fill="var(--accent-soft)" stroke="currentColor" stroke-width="1.8" />
+                  <rect x="100" y="152" width="90" height="62" fill="var(--accent-soft)" stroke="currentColor" stroke-width="1.8" />
+                  <line x1="160" y1="45" x2="160" y2="214" stroke="var(--accent)" stroke-dasharray="4 3" />
+                  <line x1="100" y1="104" x2="100" y2="152" stroke="var(--accent)" stroke-dasharray="4 3" />
+                  <line x1="190" y1="45" x2="190" y2="152" stroke="var(--accent)" stroke-dasharray="4 3" />
+                  <text x="40" y="75" class="svg-label mono">ALZADO (PV)</text>
+                  <text x="40" y="190" class="svg-label mono">PLANTA (PH)</text>
+                </svg>
+              </div>
+            </div>
+          </div>
+          <div class="info-panel">
+            <h2 class="info-panel__title">Los 4 Sistemas de Representación</h2>
+            <p class="info-panel__text">
+              Según la finalidad técnica del plano (fabricación, topografía, montaje o visualización espacial), la geometría descriptiva se articula en cuatro sistemas fundamentales:
+            </p>
+            <table class="spec-table">
+              <thead><tr><th>SISTEMA</th><th>USO PRINCIPAL</th></tr></thead>
+              <tbody>
+                <tr><td class="mono">Diédrico</td><td>Planos de fabricación, piezas mecánicas y arquitectura exacta.</td></tr>
+                <tr><td class="mono">Axonométrico</td><td>Isometría y caballera para despieces y visualización 3D medible.</td></tr>
+                <tr><td class="mono">Acotado</td><td>Topografía, curvas de nivel, cubiertas y obra civil.</td></tr>
+                <tr><td class="mono">Cónico</td><td>Perspectiva visual realista para anteproyectos arquitectónicos.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="segment-pager">
+          <a href="pilar-normalizacion.html" class="pager-link"><span class="pager-link__dir mono">← PILAR ANTERIOR</span><span class="pager-link__title">Normalización (ISO / DIN)</span></a>
+          <a href="pilar-cad.html" class="pager-link pager-link--next"><span class="pager-link__dir mono">SIGUIENTE PILAR →</span><span class="pager-link__title">Del Tablero Tradicional al CAD</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container">
+      <div class="title-block">
+        <div class="title-block__cell title-block__cell--wide">
+          <span class="mono title-block__label">PROYECTO</span>
+          <strong>TRAZO.CAD — PORTAL EDUCATIVO DE DIBUJO TÉCNICO</strong>
+        </div>
+        <div class="title-block__cell">
+          <span class="mono title-block__label">SISTEMA</span>
+          <span class="mono">ISO-E / PRIMER DIEDRO</span>
+        </div>
+        <div class="title-block__cell">
+          <span class="mono title-block__label">UNIDAD</span>
+          <span class="mono">MILÍMETROS [mm]</span>
+        </div>
+        <div class="title-block__cell">
+          <span class="mono title-block__label">NAVEGACIÓN</span>
+          <span class="mono">
+            <a href="index.html">Inicio</a> ·
+            <a href="galeria.html">Galería</a> ·
+            <a href="historia.html">Historia</a> ·
+            <a href="aplicaciones.html">Aplicaciones</a>
+          </span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

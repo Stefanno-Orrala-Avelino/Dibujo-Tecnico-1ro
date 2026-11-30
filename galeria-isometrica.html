@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="paper">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Láminas y fundamentos de Perspectiva Isométrica a 30 grados y despieces axonométricos." />
+  <title>Perspectiva Isométrica // TRAZO.CAD</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-nav="galeria">
+  <a class="skip-link" href="#main-content">Saltar al contenido principal</a>
+  <header class="navbar" id="navbar">
+    <div class="navbar__inner container">
+      <a href="index.html" class="brand" aria-label="Inicio - TRAZO Dibujo Técnico">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
+            <rect x="2" y="2" width="28" height="28" stroke="currentColor" stroke-width="1.5" />
+            <path d="M2 22 L22 2 M10 30 L30 10" stroke="currentColor" stroke-width="1.2" stroke-dasharray="2 2" />
+            <circle cx="16" cy="16" r="5" stroke="var(--accent)" stroke-width="1.8" />
+            <path d="M16 7 V25 M7 16 H25" stroke="var(--accent)" stroke-width="1.2" />
+          </svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">TRAZO<span class="brand__accent">.CAD</span></span>
+          <span class="brand__sub mono">NORM ISO 128 // REV 05</span>
+        </span>
+      </a>
+      <nav class="nav" id="primary-nav" aria-label="Navegación principal">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html" data-section="inicio"><span class="mono">01</span> Inicio</a></li>
+          <li><a class="nav__link is-active" href="galeria.html" data-section="galeria"><span class="mono">02</span> Galería</a></li>
+          <li><a class="nav__link" href="historia.html" data-section="historia"><span class="mono">03</span> Historia</a></li>
+          <li><a class="nav__link" href="aplicaciones.html" data-section="aplicaciones"><span class="mono">04</span> Aplicaciones</a></li>
+        </ul>
+      </nav>
+      <div class="navbar__tools">
+        <div class="coord-readout mono" aria-hidden="true">
+          <span class="coord-readout__dot"></span>
+          <span id="coord-x">X: 000.0</span>
+          <span id="coord-y">Y: 000.0</span>
+          <span class="coord-readout__unit">mm</span>
+        </div>
+        <button type="button" class="theme-toggle mono" id="theme-toggle" aria-pressed="false">
+          <span class="theme-toggle__swatch" aria-hidden="true"></span>
+          <span class="theme-toggle__label" id="theme-label">CIANOTIPO</span>
+        </button>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Abrir menú">
+          <span class="nav-toggle__line"></span><span class="nav-toggle__line"></span><span class="nav-toggle__line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main id="main-content">
+    <section class="page-header">
+      <div class="container">
+        <nav class="breadcrumb mono" aria-label="Ruta de navegación">
+          <a href="index.html">Inicio</a>
+          <span class="breadcrumb__sep">/</span>
+          <a href="galeria.html">Galería</a>
+          <span class="breadcrumb__sep">/</span>
+          <span aria-current="page">Perspectiva Isométrica</span>
+        </nav>
+        <div class="section__eyebrow mono">CATEGORÍA 02 // AXONOMETRÍA 120°</div>
+        <h1 class="section__title">Perspectiva Isométrica</h1>
+        <p class="section__lead">Proyección axonométrica ortogonal donde los tres ejes principales X, Y, Z forman 120° entre sí, permitiendo visualizar volumen y ensamblajes en una sola vista.</p>
+        <div class="segment-nav" aria-label="Navegación de segmentos">
+          <a href="galeria.html" class="segment-pill">← Todas las láminas</a>
+          <a href="galeria-ortogonal.html" class="segment-pill">Proyecciones Ortogonales</a>
+          <a href="galeria-isometrica.html" class="segment-pill is-active">Perspectiva Isométrica</a>
+          <a href="galeria-cortes.html" class="segment-pill">Cortes y Secciones</a>
+          <a href="galeria-cad.html" class="segment-pill">Modelado 3D / CAD</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="info-panel reveal" style="margin-bottom: 1.75rem;">
+          <h2 class="info-panel__title">Ejes a 30° y Elipses Isométricas</h2>
+          <p class="info-panel__text">
+            En el dibujo isométrico convencional se aplica la misma escala en los tres ejes (1:1 en dibujo isométrico sin reducción, o 0.816 en proyección isométrica pura). Los círculos contenidos en caras paralelas a los planos coordenados se proyectan como elipses orientadas a 30°.
+          </p>
+        </div>
+        <div class="gallery-grid" id="gallery-grid" data-category="isometrica" aria-live="polite"></div>
+        <div class="segment-pager">
+          <a href="galeria-ortogonal.html" class="pager-link"><span class="pager-link__dir mono">← CATEGORÍA ANTERIOR</span><span class="pager-link__title">Proyecciones Ortogonales</span></a>
+          <a href="galeria-cortes.html" class="pager-link pager-link--next"><span class="pager-link__dir mono">SIGUIENTE CATEGORÍA →</span><span class="pager-link__title">Cortes y Secciones</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container">
+      <div class="title-block">
+        <div class="title-block__cell title-block__cell--wide">
+          <span class="mono title-block__label">PROYECTO</span>
+          <strong>TRAZO.CAD — PORTAL EDUCATIVO DE DIBUJO TÉCNICO</strong>
+        </div>
+        <div class="title-block__cell">
+          <span class="mono title-block__label">SISTEMA</span>
+          <span class="mono">ISO-E / PRIMER DIEDRO</span>
+        </div>
+        <div class="title-block__cell">
+          <span class="mono title-block__label">UNIDAD</span>
+          <span class="mono">MILÍMETROS [mm]</span>
+        </div>
+        <div class="title-block__cell">
+          <span class="mono title-block__label">NAVEGACIÓN</span>
+          <span class="mono">
+            <a href="index.html">Inicio</a> ·
+            <a href="galeria.html">Galería</a> ·
+            <a href="historia.html">Historia</a> ·
+            <a href="aplicaciones.html">Aplicaciones</a>
+          </span>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <div class="modal" id="blueprint-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal__backdrop" data-close-modal="true"></div>
+    <div class="modal__dialog" role="document">
+      <div class="modal__header">
+        <div class="modal__heading">
+          <span class="mono modal__code" id="modal-code">PLN-001</span>
+          <h3 class="modal__title" id="modal-title">Título del Plano</h3>
+        </div>
+        <div class="modal__controls">
+          <button type="button" class="icon-btn mono" id="zoom-out" aria-label="Alejar plano">-</button>
+          <span class="zoom-level mono" id="zoom-level">100%</span>
+          <button type="button" class="icon-btn mono" id="zoom-in" aria-label="Acercar plano">+</button>
+          <button type="button" class="icon-btn mono" id="zoom-reset">1:1</button>
+          <button type="button" class="icon-btn icon-btn--close" id="modal-close" aria-label="Cerrar">✕</button>
+        </div>
+      </div>
+      <div class="modal__body">
+        <div class="modal__viewport" id="modal-viewport">
+          <div class="modal__stage-tabs">
+            <button type="button" class="media-switch__btn mono is-active" data-modal-mode="svg" aria-pressed="true">PLANO VECTORIAL SVG</button>
+            <button type="button" class="media-switch__btn mono" data-modal-mode="png" aria-pressed="false">LÁMINA MULTIMEDIA PNG</button>
+          </div>
+          <div class="modal__svg-stage" id="modal-svg-stage"></div>
+        </div>
+        <aside class="modal__spec-sheet" aria-label="Ficha técnica del plano">
+          <div class="spec-sheet__head mono">FICHA TÉCNICA DE INGENIERÍA</div>
+          <p class="spec-sheet__desc" id="modal-desc"></p>
+          <dl class="spec-sheet__grid">
+            <div class="spec-row"><dt class="mono">CATEGORÍA</dt><dd id="modal-category"></dd></div>
+            <div class="spec-row"><dt class="mono">ESCALA</dt><dd class="mono" id="modal-scale"></dd></div>
+            <div class="spec-row"><dt class="mono">SISTEMA DE PROYECCIÓN</dt><dd id="modal-projection"></dd></div>
+            <div class="spec-row"><dt class="mono">TIPO DE LÍNEA (ISO 128)</dt><dd id="modal-lines"></dd></div>
+            <div class="spec-row"><dt class="mono">FORMATO / TOLERANCIA</dt><dd class="mono" id="modal-standard"></dd></div>
+          </dl>
+        </aside>
+      </div>
+    </div>
+  </div>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

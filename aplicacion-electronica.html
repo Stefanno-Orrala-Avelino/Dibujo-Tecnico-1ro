@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="paper">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Dibujo técnico en Electrónica y Mecatrónica: esquemáticos IEC 60617, diseño de PCB multicapa y robótica." />
+  <title>Aplicación C: Electrónica y Mecatrónica // TRAZO.CAD</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-nav="aplicaciones">
+  <a class="skip-link" href="#main-content">Saltar al contenido principal</a>
+  <header class="navbar" id="navbar">
+    <div class="navbar__inner container">
+      <a href="index.html" class="brand" aria-label="Inicio - TRAZO Dibujo Técnico">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
+            <rect x="2" y="2" width="28" height="28" stroke="currentColor" stroke-width="1.5" />
+            <path d="M2 22 L22 2 M10 30 L30 10" stroke="currentColor" stroke-width="1.2" stroke-dasharray="2 2" />
+            <circle cx="16" cy="16" r="5" stroke="var(--accent)" stroke-width="1.8" />
+            <path d="M16 7 V25 M7 16 H25" stroke="var(--accent)" stroke-width="1.2" />
+          </svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">TRAZO<span class="brand__accent">.CAD</span></span>
+          <span class="brand__sub mono">NORM ISO 128 // REV 05</span>
+        </span>
+      </a>
+      <nav class="nav" id="primary-nav" aria-label="Navegación principal">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html" data-section="inicio"><span class="mono">01</span> Inicio</a></li>
+          <li><a class="nav__link" href="galeria.html" data-section="galeria"><span class="mono">02</span> Galería</a></li>
+          <li><a class="nav__link" href="historia.html" data-section="historia"><span class="mono">03</span> Historia</a></li>
+          <li><a class="nav__link is-active" href="aplicaciones.html" data-section="aplicaciones"><span class="mono">04</span> Aplicaciones</a></li>
+        </ul>
+      </nav>
+      <div class="navbar__tools">
+        <div class="coord-readout mono" aria-hidden="true">
+          <span class="coord-readout__dot"></span>
+          <span id="coord-x">X: 000.0</span>
+          <span id="coord-y">Y: 000.0</span>
+          <span class="coord-readout__unit">mm</span>
+        </div>
+        <button type="button" class="theme-toggle mono" id="theme-toggle" aria-pressed="false">
+          <span class="theme-toggle__swatch" aria-hidden="true"></span>
+          <span class="theme-toggle__label" id="theme-label">CIANOTIPO</span>
+        </button>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Abrir menú">
+          <span class="nav-toggle__line"></span><span class="nav-toggle__line"></span><span class="nav-toggle__line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main id="main-content">
+    <section class="page-header">
+      <div class="container">
+        <nav class="breadcrumb mono" aria-label="Ruta de navegación">
+          <a href="index.html">Inicio</a>
+          <span class="breadcrumb__sep">/</span>
+          <a href="aplicaciones.html">Aplicaciones</a>
+          <span class="breadcrumb__sep">/</span>
+          <span aria-current="page">Esquemáticos, Diseño PCB y Ensamblajes Robóticos</span>
+        </nav>
+        <div class="section__eyebrow mono">RAMA C // ELECTRÓNICA Y MECATRÓNICA</div>
+        <h1 class="section__title">Esquemáticos, Diseño PCB y Ensamblajes Robóticos</h1>
+        <p class="section__lead">Convergencia entre esquemas eléctricos normalizados, enrutamiento de circuitos impresos multicapa y envolventes mecatrónicas.</p>
+        <div class="segment-nav" aria-label="Navegación de segmentos">
+          <a href="aplicaciones.html" class="segment-pill">← Todas las disciplinas</a>
+          <a href="aplicacion-mecanica.html" class="segment-pill">A. Mecánica e Industrial</a>
+          <a href="aplicacion-arquitectura.html" class="segment-pill">B. Arquitectura</a>
+          <a href="aplicacion-electronica.html" class="segment-pill is-active">C. Electrónica / PCB</a>
+          <a href="aplicacion-producto.html" class="segment-pill">D. Diseño de Producto</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="segment-grid reveal">
+          <div class="media-box" data-media-box>
+            <div class="media-box__toolbar">
+              <span class="media-box__label mono">ECAD-MCAD // PCB LAYOUT</span>
+              <div class="media-switch">
+                <button type="button" class="media-switch__btn mono is-active" data-mode="png" aria-pressed="true">LÁMINA PNG</button>
+                <button type="button" class="media-switch__btn mono" data-mode="svg" aria-pressed="false">ESQUEMA SVG</button>
+              </div>
+            </div>
+            <div class="media-box__stage">
+              <div data-media-view="png"><img src="assets/img/app-electronica.png" alt="Placa PCB con microcontrolador y pistas de cobre" class="media-box__img" /></div>
+              <div data-media-view="svg" hidden>
+                <svg viewBox="0 0 320 230" fill="none">
+                  <rect x="34" y="44" width="252" height="156" rx="8" fill="var(--accent-soft)" stroke="currentColor" stroke-width="2" />
+                  <rect x="128" y="92" width="64" height="64" fill="var(--surface-svg)" stroke="currentColor" stroke-width="1.8" />
+                  <text x="160" y="127" text-anchor="middle" class="svg-dim mono">MCU</text>
+                  <polyline points="128,108 94,108 78,92 64,92" stroke="var(--accent)" stroke-width="1.6" />
+                  <polyline points="192,124 232,124 246,138 256,138" stroke="var(--accent)" stroke-width="1.6" />
+                  <text x="160" y="216" text-anchor="middle" class="svg-dim mono">PISTAS 0.25 mm · 4 CAPAS</text>
+                </svg>
+              </div>
+            </div>
+          </div>
+          <div class="info-panel">
+            <h2 class="info-panel__title">De la Lógica Esquemática al Hardware Físico</h2>
+            <p class="info-panel__text">
+              El diseño electrónico comienza con diagramas esquemáticos normalizados (IEC 60617) que definen la conectividad eléctrica sin importar la posición física. Luego, en el diseño de PCB se especifican reglas de anchura de pista, distancias de aislamiento, vías térmicas y archivos Gerber/ODB++ para fabricación, validando su ajuste mecánico dentro del chasis robótico.
+            </p>
+            <table class="spec-table">
+              <thead><tr><th>CAPA / FASE</th><th>DOCUMENTACIÓN GENERADA</th></tr></thead>
+              <tbody>
+                <tr><td class="mono">Esquemático</td><td>Símbolos IEC/IEEE, referencias R/C/U y lista de conexiones (Netlist).</td></tr>
+                <tr><td class="mono">Layout PCB</td><td>Pistas de cobre, máscara antisoldante, serigrafía y taladros.</td></tr>
+                <tr><td class="mono">ECAD-MCAD</td><td>Exportación 3D STEP de la placa hacia ensamblaje mecatrónico.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="segment-pager">
+          <a href="aplicacion-arquitectura.html" class="pager-link"><span class="pager-link__dir mono">← RAMA ANTERIOR</span><span class="pager-link__title">Arquitectura y Construcción</span></a>
+          <a href="aplicacion-producto.html" class="pager-link pager-link--next"><span class="pager-link__dir mono">SIGUIENTE RAMA →</span><span class="pager-link__title">Diseño de Producto</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container">
+      <div class="title-block">
+        <div class="title-block__cell title-block__cell--wide">
+          <span class="mono title-block__label">PROYECTO</span>
+          <strong>TRAZO.CAD — PORTAL EDUCATIVO DE DIBUJO TÉCNICO</strong>
+        </div>
+        <div class="title-block__cell">
+          <span class="mono title-block__label">SISTEMA</span>
+          <span class="mono">ISO-E / PRIMER DIEDRO</span>
+        </div>
+        <div class="title-block__cell">
+          <span class="mono title-block__label">UNIDAD</span>
+          <span class="mono">MILÍMETROS [mm]</span>
+        </div>
+        <div class="title-block__cell">
+          <span class="mono title-block__label">NAVEGACIÓN</span>
+          <span class="mono">
+            <a href="index.html">Inicio</a> ·
+            <a href="galeria.html">Galería</a> ·
+            <a href="historia.html">Historia</a> ·
+            <a href="aplicaciones.html">Aplicaciones</a>
+          </span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

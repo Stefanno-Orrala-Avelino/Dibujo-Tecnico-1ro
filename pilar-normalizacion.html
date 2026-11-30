@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="paper">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Normalización en dibujo técnico: formatos serie A, grosores de línea ISO 128, escalas y cajetines." />
+  <title>Pilar 01: Normalización ISO y DIN // TRAZO.CAD</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-nav="inicio">
+  <a class="skip-link" href="#main-content">Saltar al contenido principal</a>
+  <header class="navbar" id="navbar">
+    <div class="navbar__inner container">
+      <a href="index.html" class="brand" aria-label="Inicio - TRAZO Dibujo Técnico">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
+            <rect x="2" y="2" width="28" height="28" stroke="currentColor" stroke-width="1.5" />
+            <path d="M2 22 L22 2 M10 30 L30 10" stroke="currentColor" stroke-width="1.2" stroke-dasharray="2 2" />
+            <circle cx="16" cy="16" r="5" stroke="var(--accent)" stroke-width="1.8" />
+            <path d="M16 7 V25 M7 16 H25" stroke="var(--accent)" stroke-width="1.2" />
+          </svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">TRAZO<span class="brand__accent">.CAD</span></span>
+          <span class="brand__sub mono">NORM ISO 128 // REV 05</span>
+        </span>
+      </a>
+      <nav class="nav" id="primary-nav" aria-label="Navegación principal">
+        <ul class="nav__list">
+          <li><a class="nav__link is-active" href="index.html" data-section="inicio"><span class="mono">01</span> Inicio</a></li>
+          <li><a class="nav__link" href="galeria.html" data-section="galeria"><span class="mono">02</span> Galería</a></li>
+          <li><a class="nav__link" href="historia.html" data-section="historia"><span class="mono">03</span> Historia</a></li>
+          <li><a class="nav__link" href="aplicaciones.html" data-section="aplicaciones"><span class="mono">04</span> Aplicaciones</a></li>
+        </ul>
+      </nav>
+      <div class="navbar__tools">
+        <div class="coord-readout mono" aria-hidden="true">
+          <span class="coord-readout__dot"></span>
+          <span id="coord-x">X: 000.0</span>
+          <span id="coord-y">Y: 000.0</span>
+          <span class="coord-readout__unit">mm</span>
+        </div>
+        <button type="button" class="theme-toggle mono" id="theme-toggle" aria-pressed="false">
+          <span class="theme-toggle__swatch" aria-hidden="true"></span>
+          <span class="theme-toggle__label" id="theme-label">CIANOTIPO</span>
+        </button>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Abrir menú">
+          <span class="nav-toggle__line"></span><span class="nav-toggle__line"></span><span class="nav-toggle__line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main id="main-content">
+    <section class="page-header">
+      <div class="container">
+        <nav class="breadcrumb mono" aria-label="Ruta de navegación">
+          <a href="index.html">Inicio</a>
+          <span class="breadcrumb__sep">/</span>
+          <a href="index.html">Inicio</a>
+          <span class="breadcrumb__sep">/</span>
+          <span aria-current="page">Normalización (ISO / DIN / UNE)</span>
+        </nav>
+        <div class="section__eyebrow mono">PILAR 01 // ESTANDARIZACIÓN INTERNACIONAL</div>
+        <h1 class="section__title">Normalización (ISO / DIN / UNE)</h1>
+        <p class="section__lead">Conjunto de convenciones gráficas internacionales que garantizan que un plano técnico sea interpretado sin ambigüedades en cualquier taller o estudio del mundo.</p>
+        <div class="segment-nav" aria-label="Navegación de segmentos">
+          <a href="index.html" class="segment-pill">← Volver a Inicio</a>
+          <a href="pilar-normalizacion.html" class="segment-pill is-active">01. Normalización (ISO/DIN)</a>
+          <a href="pilar-geometria.html" class="segment-pill">02. Geometría Descriptiva</a>
+          <a href="pilar-cad.html" class="segment-pill">03. Tablero al CAD</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="segment-grid reveal">
+          <div class="media-box" data-media-box>
+            <div class="media-box__toolbar">
+              <span class="media-box__label mono">FORMATOS SERIE A // ISO 5457</span>
+              <div class="media-switch">
+                <button type="button" class="media-switch__btn mono is-active" data-mode="png" aria-pressed="true">LÁMINA PNG</button>
+                <button type="button" class="media-switch__btn mono" data-mode="svg" aria-pressed="false">ESQUEMA SVG</button>
+              </div>
+            </div>
+            <div class="media-box__stage">
+              <div data-media-view="png"><img src="assets/img/pilar-iso-norm.png" alt="Formatos serie A y herramientas ISO" class="media-box__img" /></div>
+              <div data-media-view="svg" hidden>
+                <svg viewBox="0 0 360 255" fill="none">
+                  <rect x="20" y="20" width="320" height="215" fill="var(--accent-soft)" stroke="currentColor" stroke-width="2" />
+                  <line x1="180" y1="20" x2="180" y2="235" stroke="var(--accent)" stroke-width="1.5" />
+                  <line x1="180" y1="127.5" x2="340" y2="127.5" stroke="var(--accent)" stroke-width="1.5" />
+                  <line x1="260" y1="127.5" x2="260" y2="235" stroke="var(--accent)" stroke-width="1.5" />
+                  <line x1="260" y1="181" x2="340" y2="181" stroke="var(--accent)" stroke-width="1.5" />
+                  <text x="100" y="132" text-anchor="middle" class="svg-dim mono">A1 (594×841)</text>
+                  <text x="260" y="76" text-anchor="middle" class="svg-dim mono">A2 (420×594)</text>
+                  <text x="220" y="184" text-anchor="middle" class="svg-dim mono">A3</text>
+                  <text x="300" y="158" text-anchor="middle" class="svg-dim mono">A4</text>
+                </svg>
+              </div>
+            </div>
+          </div>
+          <div class="info-panel">
+            <h2 class="info-panel__title">Reglas Clave de Normalización</h2>
+            <p class="info-panel__text">
+              La serie A de formatos parte del pliego A0 (1 m², 841 × 1189 mm) con proporción √2:1, de modo que cada corte por la mitad conserva la misma razón geométrica. Además, la norma ISO 128 fija la jerarquía de trazos para distinguir contornos visibles, aristas ocultas y ejes.
+            </p>
+            <table class="spec-table">
+              <thead><tr><th>NORMA</th><th>ÁMBITO DE APLICACIÓN</th></tr></thead>
+              <tbody>
+                <tr><td class="mono">ISO 128</td><td>Principios generales de representación, tipos y grosores de línea.</td></tr>
+                <tr><td class="mono">ISO 5457</td><td>Formatos de papel (A0–A4), márgenes y cajetín de rotulación.</td></tr>
+                <tr><td class="mono">ISO 5455</td><td>Escalas normalizadas de ampliación (2:1, 5:1) y reducción (1:2, 1:50).</td></tr>
+                <tr><td class="mono">ISO 129</td><td>Reglas de acotación dimensional, líneas auxiliares y flechas.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="segment-pager">
+          <a href="index.html" class="pager-link"><span class="pager-link__dir mono">← INICIO</span><span class="pager-link__title">Volver al Portal Principal</span></a>
+          <a href="pilar-geometria.html" class="pager-link pager-link--next"><span class="pager-link__dir mono">SIGUIENTE PILAR →</span><span class="pager-link__title">Geometría Descriptiva</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container">
+      <div class="title-block">
+        <div class="title-block__cell title-block__cell--wide">
+          <span class="mono title-block__label">PROYECTO</span>
+          <strong>TRAZO.CAD — PORTAL EDUCATIVO DE DIBUJO TÉCNICO</strong>
+        </div>
+        <div class="title-block__cell">
+          <span class="mono title-block__label">SISTEMA</span>
+          <span class="mono">ISO-E / PRIMER DIEDRO</span>
+        </div>
+        <div class="title-block__cell">
+          <span class="mono title-block__label">UNIDAD</span>
+          <span class="mono">MILÍMETROS [mm]</span>
+        </div>
+        <div class="title-block__cell">
+          <span class="mono title-block__label">NAVEGACIÓN</span>
+          <span class="mono">
+            <a href="index.html">Inicio</a> ·
+            <a href="galeria.html">Galería</a> ·
+            <a href="historia.html">Historia</a> ·
+            <a href="aplicaciones.html">Aplicaciones</a>
+          </span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
